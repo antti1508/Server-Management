@@ -54,7 +54,7 @@ Karvinen, T. 2026a. Palvelinten hallinta. Luento 26.11.2026. Haaga-Helia ammatti
 
 Karvinen, T. 2026b. Palvelinten hallinta. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/. Luettu: 27.11.2026.
 
-Chacon, S. & Straub, B. 2014. *Pro Git*. 2nd ed. Apress. Luettavissa: https://git-scm.com/book/en/v2. Luettu: 2.12.2026.
+Chacon, S. & Straub, B. 2014. Pro Git. 2nd ed. Apress. Luettavissa: https://git-scm.com/book/en/v2. Luettu: 2.12.2026.
 
 Git s.a. Git Reference Manual. Luettavissa: https://git-scm.com/docs. Luettu: 2.12.2026.
 
