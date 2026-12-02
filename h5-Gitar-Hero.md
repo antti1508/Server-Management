@@ -38,9 +38,9 @@
 
 ## f) Hae pari projektiin Moodlen keskustelusta.
 
-## g) Vapaaehtoinen:
+## g) Vapaaehtoinen: Se toinen järjestelmä
 
-## h) Vapaaehtoinen: yhteistyötä:
+## h) Vapaaehtoinen: Yhteistyötä
 
 Tämän teinkin jo tunnilla, annoin kahdelle kaverilleni oikeudet test -repositorioon, jonne he saivat lisättyä tiedostoja ja kokeiltiin myös git:n kautta komennot ```git add, git commit, git pull & git push```
 
