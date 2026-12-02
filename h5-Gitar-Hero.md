@@ -42,7 +42,7 @@
 
 ## h) Vapaaehtoinen: yhteistyötä:
 
-Tämän teinkin jo tunnilla, annoin kahdelle kaverilleni oikeudet test -repositorioon, jonne he saivat lisättyä tiedostoja ja kokeiltiin myös git:n kautta komennot ```git add, git commit, git pull git push```
+Tämän teinkin jo tunnilla, annoin kahdelle kaverilleni oikeudet test -repositorioon, jonne he saivat lisättyä tiedostoja ja kokeiltiin myös git:n kautta komennot ```git add, git commit, git pull & git push```
 
 <img width="2543" height="1111" alt="image" src="https://github.com/user-attachments/assets/66e1a152-27e8-40d9-b29a-cbd0150f6529" />
 
