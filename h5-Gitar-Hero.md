@@ -38,6 +38,8 @@
 
 ## f) Hae pari projektiin Moodlen keskustelusta.
 
+Projekti on jo palautettu, eli tämä on valmis.
+
 ## g) Vapaaehtoinen: Se toinen järjestelmä
 
 ## h) Vapaaehtoinen: Yhteistyötä
