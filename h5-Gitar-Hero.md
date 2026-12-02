@@ -2,6 +2,30 @@
 
 ## x) Lue ja tiivistä
 
+### Tiivistelmä: Chacon and Straub 2014: Pro Git, 2ed: 1.3 Getting Started - What is Git?
+
+- **Snapshots erojen sijaan:** Perinteiset versionhallintajärjestelmät tallentavat tiedostokohtaisia muutoslistoja, mutta Git tallentaa projektista snapshotin. Muuttumattomista tiedostoista tallennetaan vain viittaus aiempaan versioon.
+- **Paikallinen toiminta:** Koko projektin historia on paikallisella levyllä, joten historian selaaminen ja commitointi onnistuvat nopeasti ja myös ilman verkkoyhteyttä.
+- **Tiedon eheys:** Kaikki Gitin tietokantaan tallennettava data tarkistetaan 40-merkkisellä SHA-1-tiivisteellä, jolloin tiedostoja ei voi muuttaa tai korruptoida huomaamatta.
+- **Datan lisääminen:** Suurin osa Gitin toiminnoista vain lisää tietoa tietokantaan poistamisen sijaan, joten kerran commitoitua dataa on vaikea hukata.
+- **Kolme tilaa ja aluetta:** Tiedosto on joko modified-, staged- tai committed-tilassa. Nämä vastaavat kolmea aluetta: working tree, staging area ja Git directory.
+
+**Oma havainto:** Juuri staging area tekee Gitistä joustavan, koska sen avulla muutoksista voi poimia commitiin vain yhteen asiaan liittyvät tiedostot. Arkikäytössä `git add --all` on nopea, mutta tiimityössä se voi niputtaa yhteen liian monta eri muutosta kerralla.
+
+(Chacon & Straub 2014)
+
+
+### Komennon `git add --all && git commit; git pull && git push` selitys
+
+- `git add --all` (lyhyesti `git add -A`) siirtää kaikki working treen muutokset (uudet, muokatut ja poistetut tiedostot) staging areaan seuraavaa committia varten.
+- `&&` suorittaa seuraavan komennon vain, jos edellinen komento onnistui.
+- `git commit` tallentaa staging areassa olevat muutokset pysyvästi paikalliseen Git-tietokantaan. Ilman `-m`-vipua avautuu tekstieditori commit-viestiä varten.
+- `;` erottaa komennot toisistaan niin, että seuraava komento ajetaan riippumatta edellisen onnistumisesta (eli `git pull` ajetaan, vaikka `git commit` ei tekisi mitään).
+- `git pull` hakee muutokset etärepositoriosta ja yhdistää ne paikalliseen haaraan (oletuksena `git fetch` + `git merge`, tai asetuksista riippuen `git rebase`).
+- `git push` lähettää paikalliset commitit etärepositorioon muiden saataville.
+
+(Chacon & Straub 2014; Git s.a.; GNU Project s.a.)
+
 ## a) Online.
 
 ## b) Dolly.
@@ -22,3 +46,9 @@
 Karvinen, T. 2026a. Palvelinten hallinta. Luento 26.11.2026. Haaga-Helia ammattikorkeakoulu.
 
 Karvinen, T. 2026b. Palvelinten hallinta. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/. Luettu: 27.11.2026.
+
+Chacon, S. & Straub, B. 2014. *Pro Git*. 2nd ed. Apress. Luettavissa: https://git-scm.com/book/en/v2. Luettu: 2.12.2026.
+
+Git s.a. Git Reference Manual. Luettavissa: https://git-scm.com/docs. Luettu: 2.12.2026.
+
+GNU Project s.a. Bash Reference Manual. Free Software Foundation. Luettavissa: https://www.gnu.org/software/bash/manual/. Luettu: 2.12.2026.
