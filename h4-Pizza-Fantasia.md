@@ -6,9 +6,9 @@
 
 #### 4.12.1 Size and Complexity of Some DSLs (s. 112)
 
-- Karvinen analysoi Salt-työkalun (versio 2017.7.4 "Nitrogen") lähdekoodista generoitua dokumentaatiota. Saltin DSL sisältää 510 tilafunktiota (*state functions*), joiden dokumentaatio on yli 20 000 riviä ja yli 75 000 sanaa.
-- Lukuun eivät sisälly ehtolauseet (`if-else`) tai silmukat (`for`). Salt toteuttaa nämä generoimalla YAML-koodia Jinja2-mallipohjilla (*templates*), mikä luo ylläpitäjälle uuden matalan tason abstraktiokerroksen hallittavaksi.
-- Puppet tarjoaa suoraan 113 funktiota. Sen kontrollirakenteet eroavat huomattavasti yleiskäyttöisistä kielistä (kuten C, Go tai Python): esimerkiksi toistuvia tehtäviä varten funktioiden sijaan käytetään omia erikoiskäsitteitä, kuten virtuaalisia resursseja (*virtual resources*).
+- Karvinen analysoi Salt-työkalun (versio 2017.7.4 "Nitrogen") lähdekoodista generoitua dokumentaatiota. Saltin DSL sisältää 510 tilafunktiota, joiden dokumentaatio on yli 20 000 riviä ja yli 75 000 sanaa.
+- Lukuun eivät sisälly ehtolauseet (`if-else`) tai silmukat (`for`). Salt toteuttaa nämä generoimalla YAML-koodia Jinja2-mallipohjilla, mikä luo ylläpitäjälle uuden matalan tason abstraktiokerroksen hallittavaksi.
+- Puppet tarjoaa suoraan 113 funktiota. Sen kontrollirakenteet eroavat huomattavasti yleiskäyttöisistä kielistä (kuten C, Go tai Python): esimerkiksi toistuvia tehtäviä varten funktioiden sijaan käytetään omia erikoiskäsitteitä, kuten virtuaalisia resursseja.
 
 #### 4.12.2 Use of DSL Functions in Case Configuration (s. 112–115)
 
