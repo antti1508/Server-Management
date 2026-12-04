@@ -28,6 +28,12 @@
 
 ## a) Online.
 
+Aloitin tehtävän luomalla uuden repositorion jonka nimessä on sunshine (https://github.com/antti1508/Server-Management-Sunshine). Luontivaiheessa määritin repositoriolle asetukset, joita oltiinkin käyty läpi aikaisemmilla luennoilla. Kirjoitin lyhyen descriptionin ja lisäsin README.md -tiedoston, sekä valitsin lisenssin GNU 3.0. Alempana kuva valitsemistani asetuksista.
+
+<img width="1132" height="939" alt="image" src="https://github.com/user-attachments/assets/8a96b071-b468-4ee8-892d-2d3efccef057" />
+
+Kuva 1. Repositorion asetukset
+
 ## b) Dolly.
 
 ## c) Doh!
