@@ -48,13 +48,25 @@ Kuva 3. Muutokset verkossa.
 
 ## c) Doh!
 
+Korvasin README.md -tiedoston sisällön kokonaan tekstillä "README has been destroyed" ja ajoin sen stagingiin komennolla git add . mutta tämän jälkeen en ajanut committia vaan komennon ```git reset --hard``` alempana kuva prosessista:
+
+<img width="1540" height="716" alt="image" src="https://github.com/user-attachments/assets/eb99b044-8c2f-466e-92e3-f8365c756e27" />
+
+Kuva 4. Git reset --hard käytössä
+
+Kuvassa värit kuvaavat seuraavaa:
+- **Sininen:** Tiedosto kun muutoksia alettiin tekemään.
+- **Punainen:** muutettu ja stagettu tiedosto
+- **Vihreä:** git reset --hard kommennon jälkeen tiedosto on ennallaan
+
+
 ## d) Tukki.
 
 ## e) Gitanbile.
 
 ## f) Hae pari projektiin Moodlen keskustelusta.
 
-Projekti on jo palautettu, eli tämä on valmis.
+Projekti on jo palautettu ja esitetty, eli tämä on valmis.
 
 ## g) Vapaaehtoinen: Se toinen järjestelmä
 
