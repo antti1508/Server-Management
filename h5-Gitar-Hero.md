@@ -83,6 +83,14 @@ Projekti on jo palautettu ja esitetty, eli tämä on valmis.
 
 ## g) Vapaaehtoinen: Se toinen järjestelmä
 
+Päätin asentaa git:n pc:lleni, joka käyttää Windows 11 -käyttöjärjestelmää. Asensin gitin installerin osoitteesta: https://git-scm.com/install/windows. Kun installerin haku verkosta oli valmis ajoin installerin tietokoneella. Itse asennus wizardi oli aikalailla nextin näpyttelyä, vaihdoin default text editorin.
+
+Gitin avauduttua asennuksen jälkeen kokeilin vielä kloonata Server-Management-Sunshine repositorien testin vuoksi, alempana kuva:
+
+<img width="1270" height="1049" alt="image" src="https://github.com/user-attachments/assets/592e91d9-8e98-4dc6-9a08-a2c1e826c6c8" />
+
+Kuva. Kloonattu repositoria Gitin Windows-versiolla.
+
 ## h) Vapaaehtoinen: Yhteistyötä
 
 Tämän teinkin jo tunnilla, annoin kahdelle kaverilleni oikeudet test -repositorioon, jonne he saivat lisättyä tiedostoja ja kokeiltiin myös git:n kautta komennot ```git add, git commit, git pull & git push```
@@ -90,7 +98,6 @@ Tämän teinkin jo tunnilla, annoin kahdelle kaverilleni oikeudet test -reposito
 <img width="2543" height="1111" alt="image" src="https://github.com/user-attachments/assets/66e1a152-27e8-40d9-b29a-cbd0150f6529" />
 
 Kuva. Muiden commitit githubissa
-
 
 ## Lähteet
 Karvinen, T. 2026a. Palvelinten hallinta. Luento 26.11.2026. Haaga-Helia ammattikorkeakoulu.
