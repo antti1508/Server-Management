@@ -69,7 +69,7 @@ Ajoin seuraavaksi komennon git log --patch ja sain tulosteeksi lokia. Avaan seur
 Kuva 5. Komennon git log --patch tuloste.
 
 Kuvassa värit näyttävät seuraavaa:
-- Sininen: fff4f21f787b48a12f9ca30b6a472538c5ba23d on commitin yksilöllinen tunniste. Suluissa oleva (HEAD -> main, origin/main, origin/HEAD) kertoo, että paikallinen main branch ja GitHub repo (origin/main) ovat ajan tasalla tässä kohdassa. Author näyttää commitin tekijän nimen ja sähköpostiosoitteen, tiedot ovat oikein. Date kertoo commitin tarkan aikaleiman.
+- Sininen: fff4f21f787b48a12f9ca30b6a472538c5ba23d on commitin yksilöllinen tunniste. Author näyttää commitin tekijän nimen ja sähköpostiosoitteen, tiedot ovat oikein. Date kertoo commitin tarkan aikaleiman.
 - Keltainen: Kohdassa näkyy commitin viesti eli lyhyt kuvaus siitä mitä commitissa tehtiin, tässä lokissa se on "Modified README.md"
 - Vihreä: Yläosan kertoo, mitä tiedostoa on muokattu (README.md) ja miten rivimäärä muuttui (2 rivistä 4 riviin). Alaosassa näkyy tiedoston sisältö, mustat rivit ovat ennallaan pysynyttä tekstiä, ja vihreällä +-merkillä alkavat rivit ovat tällä kerralla lisättyjä uusia rivejä.
 
