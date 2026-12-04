@@ -77,6 +77,18 @@ Kuvassa värit näyttävät seuraavaa:
 
 ## e) Gitanbile.
 
+Lisäsin ansible-kansion versionhallintaan komennolla ```git init``` ansible kansion sisällä. Tämän jälkeen muutin ansiblessa asennus rooliani ja lisäsin sinne uuden paketin ufw.
+
+Tämän jälkeen ajoin ansible playbookin komennolla ```ansible-playbook site.yml``` ja sain muutoksia. Seuraavaksi lisäsin muutokset versionhallintaan komennolla git add . ja git commit
+
+<img width="1880" height="946" alt="kuva" src="https://github.com/user-attachments/assets/3e111566-5bd3-41ee-a4b7-3dd2f6c86b87" />
+
+Kuva 6. Muutokset ansiblessa.
+
+<img width="1204" height="372" alt="kuva" src="https://github.com/user-attachments/assets/d712ea75-f2e7-433c-8991-afa8cf342f91" />
+
+Kuva 7. git commit ansible kansiossa.
+
 ## f) Hae pari projektiin Moodlen keskustelusta.
 
 Projekti on jo palautettu ja esitetty, eli tämä on valmis.
@@ -89,7 +101,7 @@ Gitin avauduttua asennuksen jälkeen kokeilin vielä kloonata Server-Management-
 
 <img width="1270" height="1049" alt="image" src="https://github.com/user-attachments/assets/592e91d9-8e98-4dc6-9a08-a2c1e826c6c8" />
 
-Kuva. Kloonattu repositoria Gitin Windows-versiolla.
+Kuva 8. Kloonattu repositoria Gitin Windows-versiolla.
 
 ## h) Vapaaehtoinen: Yhteistyötä
 
@@ -97,7 +109,7 @@ Tämän teinkin jo tunnilla, annoin kahdelle kaverilleni oikeudet test -reposito
 
 <img width="2543" height="1111" alt="image" src="https://github.com/user-attachments/assets/66e1a152-27e8-40d9-b29a-cbd0150f6529" />
 
-Kuva. Muiden commitit githubissa
+Kuva 9. Muiden commitit githubissa
 
 ## Lähteet
 Karvinen, T. 2026a. Palvelinten hallinta. Luento 26.11.2026. Haaga-Helia ammattikorkeakoulu.
