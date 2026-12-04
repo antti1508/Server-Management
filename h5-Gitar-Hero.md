@@ -6,7 +6,7 @@
 
 - **Snapshots:** Git tallentaa projektista snapshotin. Muuttumattomista tiedostoista tallennetaan vain viittaus aiempaan versioon.
 - **Paikallinen toiminta:** Koko projektin historia on paikallisella levyllä, joten historian selaaminen ja commitointi onnistuvat nopeasti ja myös ilman verkkoyhteyttä.
-- **Tiedon eheys:** Kaikki Gitin tietokantaan tallennettava data tarkistetaan 40-merkkisellä SHA-1-tiivisteellä, jolloin tiedostoja ei voi muuttaa tai korruptoida huomaamatta.
+- **Tiedon eheys:** Kaikki Gitin tietokantaan tallennettava data tarkistetaan SHA-1-tiivisteellä, jolloin tiedostoja ei voi muuttaa tai korruptoida huomaamatta.
 - **Datan lisääminen:** Suurin osa Gitin toiminnoista vain lisää tietoa tietokantaan poistamisen sijaan, joten kerran commitoitua dataa on vaikea hukata.
 - **Kolme tilaa ja aluetta:** Tiedosto on joko modified-, staged- tai committed-tilassa. Nämä vastaavat kolmea aluetta: working tree, staging area ja Git directory.
 
@@ -17,10 +17,10 @@
 
 ### Komennon `git add --all && git commit; git pull && git push` selitys
 
-- `git add --all` (lyhyesti `git add -A`) siirtää kaikki working treen muutokset (uudet, muokatut ja poistetut tiedostot) staging areaan seuraavaa committia varten.
+- `git add --all` (tai `git add -A / git add .`) siirtää kaikki working treen muutokset (uudet, muokatut ja poistetut tiedostot) staging areaan seuraavaa committia varten.
 - `&&` suorittaa seuraavan komennon vain, jos edellinen komento onnistui.
 - `git commit` tallentaa staging areassa olevat muutokset pysyvästi paikalliseen Git-tietokantaan. Ilman `-m`-vipua avautuu tekstieditori commit-viestiä varten.
-- `;` erottaa komennot toisistaan niin, että seuraava komento ajetaan riippumatta edellisen onnistumisesta (eli `git pull` ajetaan, vaikka `git commit` ei tekisi mitään).
+- `;` erottaa komennot toisistaan niin, että seuraava komento ajetaan riippumatta edellisen onnistumisesta.
 - `git pull` hakee muutokset repositoriosta ja yhdistää ne paikalliseen branchiin.
 - `git push` lähettää paikalliset commitit repositorioon muiden saataville.
 
