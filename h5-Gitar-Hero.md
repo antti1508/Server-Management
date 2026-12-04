@@ -50,7 +50,7 @@ Kuva 3. Muutokset verkossa.
 
 Korvasin README.md -tiedoston sisällön kokonaan tekstillä "README has been destroyed" ja ajoin sen stagingiin komennolla git add . mutta tämän jälkeen en ajanut committia vaan komennon ```git reset --hard``` alempana kuva prosessista:
 
-<img width="1540" height="716" alt="image" src="https://github.com/user-attachments/assets/eb99b044-8c2f-466e-92e3-f8365c756e27" />
+<img width="1419" height="716" alt="image" src="https://github.com/user-attachments/assets/05bd2418-1a65-44fa-9e01-edf624a2a0b9" />
 
 Kuva 4. Git reset --hard käytössä
 
