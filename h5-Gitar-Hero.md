@@ -21,8 +21,8 @@
 - `&&` suorittaa seuraavan komennon vain, jos edellinen komento onnistui.
 - `git commit` tallentaa staging areassa olevat muutokset pysyvästi paikalliseen Git-tietokantaan. Ilman `-m`-vipua avautuu tekstieditori commit-viestiä varten.
 - `;` erottaa komennot toisistaan niin, että seuraava komento ajetaan riippumatta edellisen onnistumisesta (eli `git pull` ajetaan, vaikka `git commit` ei tekisi mitään).
-- `git pull` hakee muutokset etärepositoriosta ja yhdistää ne paikalliseen haaraan (oletuksena `git fetch` + `git merge`, tai asetuksista riippuen `git rebase`).
-- `git push` lähettää paikalliset commitit etärepositorioon muiden saataville.
+- `git pull` hakee muutokset repositoriosta ja yhdistää ne paikalliseen branchiin.
+- `git push` lähettää paikalliset commitit repositorioon muiden saataville.
 
 (Chacon & Straub 2014; Git s.a.; GNU Project s.a.)
 
