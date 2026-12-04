@@ -4,7 +4,7 @@
 
 ### Tiivistelmä: Chacon and Straub 2014: Pro Git, 2ed: 1.3 Getting Started - What is Git?
 
-- **Snapshots erojen sijaan:** Perinteiset versionhallintajärjestelmät tallentavat tiedostokohtaisia muutoslistoja, mutta Git tallentaa projektista snapshotin. Muuttumattomista tiedostoista tallennetaan vain viittaus aiempaan versioon.
+- **Snapshots:** Git tallentaa projektista snapshotin. Muuttumattomista tiedostoista tallennetaan vain viittaus aiempaan versioon.
 - **Paikallinen toiminta:** Koko projektin historia on paikallisella levyllä, joten historian selaaminen ja commitointi onnistuvat nopeasti ja myös ilman verkkoyhteyttä.
 - **Tiedon eheys:** Kaikki Gitin tietokantaan tallennettava data tarkistetaan 40-merkkisellä SHA-1-tiivisteellä, jolloin tiedostoja ei voi muuttaa tai korruptoida huomaamatta.
 - **Datan lisääminen:** Suurin osa Gitin toiminnoista vain lisää tietoa tietokantaan poistamisen sijaan, joten kerran commitoitua dataa on vaikea hukata.
