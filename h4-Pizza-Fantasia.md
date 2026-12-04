@@ -23,7 +23,6 @@
 - Luvussa tarkastellaan funktioiden riippuvuuksia järjestelmän kehittäjän näkökulmasta. Yleisimmät käyttötapaukset jakautuvat neljään ryhmään: daemon-asetukset (`package`, `file`, `service`), sovellusasetukset (`package`, `file`), käyttäjähallinta (`user`, `group`) ja tiedostojen käsittely (`file`, `directory`, `symlink`).
 - Sisäisesti kaikki toiminnot rakentuvat vain kahden suoraan kohdekoneeseen vaikuttavan perusmekanismin varaan: tiedostojen hallinnan (`file`, `dir`, `symlink`) ja ulkoisten komentojen suorituksen (`exec`).
 - Tiedostojen hallinta kannattaa toteuttaa suoraan alusta asti tarkistamalla olemassaolo ja sisältö (`if not exists`), koska asetukset ovat pääosin tekstitiedostoja. Ulkoisten komentojen (`exec`) idempotenssi varmistetaan joko komennon omalla luonteella (esim. `apt-get install`) tai tarkistamalla komennon tuottama lopputulos.
-- Muut keskeiset resurssit (`package`, `service`, `user`, `group`) sekä korkeamman tason toiminnot (kuten `cron`) voidaan toteuttaa näiden kahden perusmekanismin avulla ilman monimutkaisia lisäabstraktioita.
 
 ## a) Räpylä.
 
