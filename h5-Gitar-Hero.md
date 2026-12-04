@@ -36,6 +36,16 @@ Kuva 1. Repositorion asetukset
 
 ## b) Dolly.
 
+Tein repositorion kloonausta varten kansion GitarHero ja kloonasin repositorion itselleni SSH:n yli komennolla ```git clone git@github.com:antti1508/Server-Management-Sunshine.git``` Seuraavaksi siirryin kloonaamaani kansioon komennolla cd Server-Management-Sunshine ja muokkasin README.md tiedostoa komennolla nano README.md, kirjoitin tiedostoon uuden rivin jossa lukee "This addition was made by Antti with git over SSH.". Kun olin muokannut tiedostoa ajoin komennot git add . git commit ja git push, jonka jälkeen muutokset näkyivät verkossa.
+
+<img width="2360" height="766" alt="image" src="https://github.com/user-attachments/assets/fe4bdf23-84a1-457b-9076-9f4a8e2bc55f" />
+
+Kuva 2. Kloonattu repositorio
+
+<img width="2529" height="1291" alt="image" src="https://github.com/user-attachments/assets/67074e3b-8014-44d7-a4ec-c1a839e8617f" />
+
+Kuva 3. Muutokset verkossa. 
+
 ## c) Doh!
 
 ## d) Tukki.
